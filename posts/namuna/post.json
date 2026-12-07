@@ -1,0 +1,13 @@
+{
+  "topic": "ChatGPT'dan yaxshiroq javob olishning 3 usuli",
+  "handle": "@akkauntingiz",
+  "accent": "#7C4DFF",
+  "caption": "Shu 3 usul bilan AI javoblari 2 barobar aniqroq bo'ladi.\n\nTo'liq promptlar to'plamini olish uchun izohga PROMPT deb yozing 👇\n\n#ai #claude #prompt",
+  "slides": [
+    { "title": "AI'dan yaxshiroq javob olishning 3 usuli", "text": "Oxirigacha suring" },
+    { "title": "1. Rolni bering", "text": "\"Sen tajribali marketologsan\" deb boshlang.\nJavob darhol aniqroq bo'ladi." },
+    { "title": "2. Namuna ko'rsating", "text": "Qanday natija kerakligini bitta misol bilan ko'rsating." },
+    { "title": "3. Cheklov qo'ying", "text": "\"5 ta punkt, har biri 1 jumla\" kabi aniq shart bering." },
+    { "title": "To'liq promptlar to'plami", "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman." }
+  ]
+}
