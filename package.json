@@ -9,6 +9,7 @@
     "publish": "node scripts/publish.js",
     "metrics": "node scripts/metrics.js",
     "dm": "node scripts/dm.js",
+    "prompt-dm": "node scripts/prompt-dm.js",
     "refresh-token": "node scripts/refresh-token.js",
     "check": "node scripts/check.js"
   },

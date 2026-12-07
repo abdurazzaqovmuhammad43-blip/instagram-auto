@@ -10,6 +10,7 @@ Instagram karusel avtomatikasi: Claude Code karusel yasaydi, Instagram API orqal
 | `scripts/render.js` | Slaydlarni JPEG qilib chizadi |
 | `scripts/publish.js` | Instagram'ga karusel qilib chiqaradi |
 | `scripts/dm.js` | DM'larni o'qiydi va javob yuboradi |
+| `scripts/prompt-dm.js` | "PROMPT" izohiga Google Doc havolasini DM'da yuboradi |
 | `scripts/metrics.js` | Postlar ko'rsatkichlarini yig'adi |
 | `scripts/refresh-token.js` | Token muddatini 60 kunga uzaytiradi |
 | `scripts/check.js` | Token va limitni tekshiradi |
