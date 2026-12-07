@@ -1,16 +1,27 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1080px;height:1350px;font-family:Inter,'Segoe UI',Arial,sans-serif;background:#F7F5F0;color:#1F1D1A;padding:110px 96px;display:flex;flex-direction:column;position:relative}
-.bar{position:absolute;left:0;top:0;width:100%;height:18px;background:{{ACCENT}}}
-.num{font-size:30px;font-weight:700;color:{{ACCENT}}}
-h1{font-size:84px;line-height:1.08;font-weight:800;margin-top:40px;letter-spacing:-1px}
-.cover h1{font-size:104px;margin-top:auto}
-p{font-size:44px;line-height:1.4;margin-top:44px;color:#3A3631}
-.cta h1{color:{{ACCENT}}}
-.foot{margin-top:auto;display:flex;justify-content:space-between;font-size:30px;color:#7A736A}
-.cover .foot{margin-top:60px}
-.swipe{font-weight:700;color:{{ACCENT}}}
-</style></head><body class="{{KIND}}"><div class="bar"></div>
+body{width:1080px;height:1350px;font-family:Inter,'Segoe UI',Arial,sans-serif;background:#FAF8F4;color:#16140F;padding:96px 92px 84px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.num{display:inline-flex;align-self:flex-start;font-size:28px;font-weight:800;color:#fff;background:{{ACCENT}};border-radius:999px;padding:10px 24px;letter-spacing:1px}
+h1{font-size:88px;line-height:1.05;font-weight:850;margin-top:56px;letter-spacing:-2px}
+p{font-size:46px;line-height:1.42;margin-top:44px;color:#3B372F}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:30px;color:#8A8378;font-weight:600}
+.swipe{font-weight:800;color:{{ACCENT}};font-size:34px}
+.blob{position:absolute;right:-180px;bottom:-180px;width:560px;height:560px;border-radius:50%;background:{{ACCENT}};opacity:.10}
+/* muqova */
+.cover{background:#16140F;color:#fff}
+.cover h1{font-size:112px;margin-top:auto;color:#fff}
+.cover p{color:#CFC8BC;font-size:44px}
+.cover .foot{margin-top:72px;color:#9A938A}
+.cover .blob{opacity:.35;top:-220px;bottom:auto}
+/* yakun */
+.cta{background:{{ACCENT}};color:#fff}
+.cta .num{background:#fff;color:{{ACCENT}}}
+.cta h1{color:#fff}
+.cta p{color:#F1ECFF}
+.cta .kw{display:inline-block;background:#fff;color:{{ACCENT}};font-weight:900;padding:6px 22px;border-radius:14px;letter-spacing:2px}
+.cta .foot,.cta .swipe{color:#fff}
+.cta .blob{background:#fff;opacity:.12}
+</style></head><body class="{{KIND}}"><div class="blob"></div>
 <div class="num">{{NUM}}</div><h1>{{TITLE}}</h1><p>{{TEXT}}</p>
-<div class="foot"><span>{{HANDLE}}</span><span class="swipe">→</span></div>
+<div class="foot"><span>{{HANDLE}}</span><span class="swipe">{{SWIPE}}</span></div>
 </body></html>
