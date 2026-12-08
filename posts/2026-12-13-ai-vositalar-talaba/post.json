@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-13",
+  "topic": "Talabalar uchun bepul AI vositalari",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "O'qishda vaqtni tejaydigan bepul AI vositalari 👇\n\nQaysi birini ishlatasiz? Izohda yozing.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #ai #oqish #chatgpt #claude #uzbekistan",
+  "slides": [
+    {
+      "title": "O'qishda yordam beradigan 4 ta bepul AI vositasi",
+      "text": "Saqlab qo'ying, sessiyada kerak bo'ladi."
+    },
+    {
+      "title": "1. ChatGPT, Claude yoki Gemini",
+      "text": "Mavzuni sodda tushuntirish, reja tuzish va savol-javob uchun. Uchalasining ham bepul tarifi bor."
+    },
+    {
+      "title": "2. Google Translate va DeepL",
+      "text": "Inglizcha maqola va darsliklarni tez tushunish uchun. Muhim joylarni asl matn bilan solishtiring."
+    },
+    {
+      "title": "3. NotebookLM",
+      "text": "O'z konspektingiz yoki PDF'ingizni yuklang va faqat shu manbalar asosida savol bering."
+    },
+    {
+      "title": "4. Canva",
+      "text": "Taqdimot va slaydlarni tayyor shablonlar bilan tez yasash uchun."
+    },
+    {
+      "title": "Bitta qoida",
+      "text": "AI javobidagi fakt, sana va raqamlarni doim tekshiring. Uni yordamchi deb biling, o'qituvchi emas."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}
