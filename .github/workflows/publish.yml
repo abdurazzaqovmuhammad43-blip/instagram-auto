@@ -1,0 +1,86 @@
+# Har kuni 19:00 da (Toshkent) navbatdagi karuselni chizadi va Instagram'ga chiqaradi.
+name: Post chiqarish
+
+on:
+  schedule:
+    - cron: "0 14 * * *" # 14:00 UTC = 19:00 Toshkent
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Majburan chiqariladigan papka (masalan posts/2026-12-09-mavzu). Bo'sh qoldirsangiz, bugungi post olinadi."
+        required: false
+      dry_run:
+        description: "Faqat chizib tekshirish, chiqarmaslik"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+env:
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  IG_HANDLE: "@p2126907"
+  PUBLIC_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/
+  GRAPH_VERSION: v23.0
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Bugungi postni topish
+        id: find
+        env:
+          FORCED_POST: ${{ github.event.inputs.post }}
+        run: |
+          if [ -n "$FORCED_POST" ]; then DIR="$FORCED_POST"; else DIR="$(node scripts/next-post.js)"; fi
+          case "$DIR" in ""|posts/[A-Za-z0-9._-]*) ;; *) echo "Noto'g'ri papka: $DIR"; exit 1;; esac
+          if [ -z "$DIR" ]; then echo "Bugun chiqadigan post yo'q."; fi
+          echo "dir=$DIR" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        if: steps.find.outputs.dir != ''
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Playwright o'rnatish
+        if: steps.find.outputs.dir != ''
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Slaydlarni chizish
+        if: steps.find.outputs.dir != ''
+        run: node scripts/render.js "${{ steps.find.outputs.dir }}"
+
+      - name: Rasmlarni GitHub'ga yuklash (ochiq URL uchun)
+        if: steps.find.outputs.dir != ''
+        run: |
+          git config user.name "instagram-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "${{ steps.find.outputs.dir }}/out"
+          git commit -m "Slaydlar: ${{ steps.find.outputs.dir }}" || echo "O'zgarish yo'q"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          sleep 30
+
+      - name: Instagram'ga chiqarish
+        if: steps.find.outputs.dir != '' && github.event.inputs.dry_run != 'true'
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$IG_USER_ID" ]; then
+            echo "::warning::IG_ACCESS_TOKEN yoki IG_USER_ID sozlanmagan, post chiqarilmadi."
+            exit 0
+          fi
+          node scripts/publish.js "${{ steps.find.outputs.dir }}"
+          git add "${{ steps.find.outputs.dir }}/result.json"
+          git commit -m "Chiqarildi: ${{ steps.find.outputs.dir }}"
+          git pull --rebase origin main
+          git push origin HEAD:main

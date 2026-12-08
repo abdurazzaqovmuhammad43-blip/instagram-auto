@@ -19,14 +19,15 @@ if (total < 2 || total > 20) throw new Error('Karuselda 2 tadan 20 tagacha slayd
 
 for (const [i, s] of post.slides.entries()) {
   const html = tpl
-    .replaceAll('{{ACCENT}}', esc(post.accent || '#7C4DFF'))
-    .replaceAll('{{HANDLE}}', esc(post.handle || ''))
+    .replaceAll('{{ACCENT}}', esc(post.accent || '#2B59FF'))
+    .replaceAll('{{HANDLE}}', esc(post.handle || process.env.IG_HANDLE || ''))
     .replaceAll('{{KIND}}', i === 0 ? 'cover' : i === total - 1 ? 'cta' : 'body')
     .replaceAll('{{NUM}}', `${i + 1}/${total}`)
     .replaceAll('{{TITLE}}', esc(s.title))
     .replaceAll('{{SWIPE}}', i === total - 1 ? '' : 'Suring →')
     .replaceAll('{{TEXT}}', esc(s.text).replace(/\n/g, '<br>').replace(/\bPROMPT\b/g, '<span class="kw">PROMPT</span>'));
   await page.setContent(html, { waitUntil: 'networkidle' });
+  await page.waitForFunction(() => document.body.dataset.fit === 'done', null, { timeout: 15000 }).catch(() => {});
   const file = path.join(out, `${String(i + 1).padStart(2, '0')}.jpg`);
   await page.screenshot({ path: file, type: 'jpeg', quality: 92 });
   console.log('Tayyor:', file);

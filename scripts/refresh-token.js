@@ -8,7 +8,12 @@ u.searchParams.set('grant_type', 'ig_refresh_token');
 u.searchParams.set('access_token', need('IG_ACCESS_TOKEN'));
 const j = await (await fetch(u)).json();
 if (!j.access_token) { console.error('Yangilanmadi:', j.error?.message || j); process.exit(1); }
-if (fs.existsSync('.env')) {
+if (process.env.TOKEN_OUT) {
+  // GitHub robot uchun: yangi token faylga yoziladi, keyin secret'ga saqlanadi. Logga chiqmaydi.
+  console.log(`::add-mask::${j.access_token}`);
+  fs.writeFileSync(process.env.TOKEN_OUT, j.access_token);
+  console.log('Token yangilandi. Amal qiladi (kun):', Math.round(j.expires_in / 86400));
+} else if (fs.existsSync('.env')) {
   const env = fs.readFileSync('.env', 'utf8').replace(/^IG_ACCESS_TOKEN=.*$/m, `IG_ACCESS_TOKEN=${j.access_token}`);
   fs.writeFileSync('.env', env);
   console.log('Token yangilandi va .env ga yozildi. Amal qiladi (kun):', Math.round(j.expires_in / 86400));

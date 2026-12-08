@@ -1,0 +1,48 @@
+# Har kuni so'nggi postlar natijalarini yig'ib, data/metrics/ ga yozadi.
+# Claude haftalik tahlilda shu fayllarni o'qiydi.
+name: Natijalarni yig'ish
+
+on:
+  schedule:
+    - cron: "30 15 * * *" # 20:30 Toshkent
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+env:
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  GRAPH_VERSION: v23.0
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Ko'rsatkichlarni olish
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$IG_USER_ID" ]; then
+            echo "Token hali sozlanmagan, o'tkazib yuborildi."
+            exit 0
+          fi
+          node scripts/metrics.js 20
+          D=$(TZ=Asia/Tashkent date +%F)
+          mkdir -p data/metrics
+          cp metrics.json "data/metrics/$D.json"
+          mv metrics.json data/metrics/latest.json
+          git config user.name "instagram-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/metrics
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Natijalar: $D"
+          git pull --rebase origin main
+          git push origin HEAD:main

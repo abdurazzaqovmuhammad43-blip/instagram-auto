@@ -1,6 +1,15 @@
 # instagram-auto
 
-Instagram karusel avtomatikasi: Claude Code karusel yasaydi, Instagram API orqali chiqaradi, DM'larga javob beradi va natijalarni yig'adi. ManyChat (bepul) "PROMPT" izohiga DM yuboradi.
+Instagram karusel avtomatikasi. Claude har hafta 7 ta post yozadi, bepul GitHub robotlari (GitHub Actions) esa har kuni 19:00 da postni chizib chiqaradi, "PROMPT" izohiga DM yuboradi va natijalarni yig'adi. Kompyuter yoqiq turishi shart emas.
+
+## Sozlash (bir marta)
+1. Settings → Secrets and variables → Actions → New repository secret:
+   - `IG_ACCESS_TOKEN` — Instagram API token'i
+   - `IG_USER_ID` — Instagram akkaunt ID'si
+   - `GH_PAT` — token'ni avtomatik yangilash uchun (fine-grained, faqat shu repo, Secrets: Read and write)
+2. Actions bo'limida robotlar yoqilganini tekshiring.
+
+Robotlar: `.github/workflows/` (publish, prompt-dm, metrics, refresh-token).
 
 ## Tuzilma
 | Fayl | Vazifasi |

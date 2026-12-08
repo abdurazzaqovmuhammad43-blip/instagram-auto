@@ -1,0 +1,34 @@
+# Har oyning 1- va 15-kuni Instagram token'ini yangilaydi (u 60 kun yashaydi)
+# va yangisini GitHub secret'ga yozadi. Buning uchun GH_PAT secret kerak
+# (fine-grained token, faqat shu repo, "Secrets: Read and write" ruxsati).
+name: Token yangilash
+
+on:
+  schedule:
+    - cron: "0 3 1,15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Yangilash
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          TOKEN_OUT: ${{ runner.temp }}/ig_token
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ]; then echo "Token hali sozlanmagan."; exit 0; fi
+          if [ -z "$GH_TOKEN" ]; then echo "::error::GH_PAT secret yo'q, yangi token saqlanmaydi."; exit 1; fi
+          node scripts/refresh-token.js
+          gh secret set IG_ACCESS_TOKEN --repo "${{ github.repository }}" < "$TOKEN_OUT"
+          rm -f "$TOKEN_OUT"
+          echo "Token yangilandi va saqlandi."

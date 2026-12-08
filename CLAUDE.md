@@ -1,24 +1,35 @@
 # Instagram karusel avtomatikasi — Claude uchun yo'riqnoma
 
-Bu repo Instagram'ga har kuni karusel chiqaradi. Pullik qism faqat Claude obunasi.
+Akkaunt: @p2126907. Mavzu: AI, ta'lim, biznes. Auditoriya: talabalar, keyin kichik biznes egalari. Til: o'zbek (lotin).
+Pullik qism faqat Claude obunasi. Qolgan hammasi bepul GitHub robotlarida (`.github/workflows/`) ishlaydi.
 
-## Har ishga tushishda (har 4 soatda) bajariladigan tartib
-1. `node scripts/check.js` — token va limitni tekshir. Xato bo'lsa, to'xta va sababini yoz.
-2. DM: `node scripts/dm.js list`. Har bir savolga qisqa, xushmuomala o'zbekcha javob yoz va `node scripts/dm.js reply <from_id> "<matn>"` bilan yubor. Faqat 24 soat ichida yozganlarga. Shubhali yoki shaxsiy savollarga javob berma, ro'yxatga yoz.
-3. "PROMPT" izohlari: `node scripts/prompt-dm.js` (ManyChat 25 kontakt limitiga yetgandan keyin asosiy yo'l). `data/replied.json` ni commit qil.
-4. Post vaqti kelgan bo'lsa (kunlik reja pastda):
-   - `posts/<YYYY-MM-DD-mavzu>/post.json` yarat (namuna: `posts/namuna/post.json`). 5–8 slayd, 1-slayd ilgak, oxirgisi "izohga PROMPT deb yozing".
-   - `node scripts/render.js posts/<papka>` → JPEG slaydlar.
-   - Rasmlarni commit qilib `main` ga push qil (GitHub Pages ularni ochiq URL qiladi), 1–2 daqiqa kut.
-   - `node scripts/publish.js posts/<papka> --dry-run` → URL'lar ochiqmi tekshir.
-   - Tasdiq rejimi yoqilgan bo'lsa (`APPROVAL_REQUIRED=1`), chiqarma: holatni "Tayyor, tasdiq kutyapti" deb yoz va to'xta.
-   - Aks holda `node scripts/publish.js posts/<papka>`.
-5. Kuniga bir marta: `node scripts/metrics.js 10` va natijani "Instagram karusel tracker" Google Sheets jadvaliga yoz.
-6. Dushanba kunlari: o'tgan hafta postlarini tahlil qil (eng ko'p saqlangan/ulashilgan mavzular) va keyingi hafta uchun 7 ta mavzu taklif qil.
-7. Oyiga bir marta (har oyning 1-kuni): `node scripts/refresh-token.js`.
+## Kim nima qiladi
+
+| Ish | Kim | Qachon |
+|---|---|---|
+| Post chizish (JPEG) va Instagram'ga chiqarish | `publish.yml` | Har kuni 19:00 (Toshkent) |
+| "PROMPT" izohiga DM | `prompt-dm.yml` | Har 30 daqiqa |
+| Natijalarni `data/metrics/` ga yozish | `metrics.yml` | Har kuni 20:30 |
+| Token yangilash | `refresh-token.yml` | Oyiga 2 marta |
+| Haftalik tahlil va keyingi 7 kunlik postlar | Claude | Har yakshanba |
+
+## Claude'ning haftalik ishi (yakshanba)
+
+1. `data/metrics/latest.json` ni o'qi. Eng ko'p saqlangan va ulashilgan postlar mavzusini aniqla. Ma'lumot bo'lmasa, shu bosqichni o'tkazib yubor.
+2. Keyingi dushanbadan yakshanbagacha 7 ta post yoz: har kunga bitta `posts/<YYYY-MM-DD>-<qisqa-mavzu>/post.json`.
+   - Maydonlar: `date` (YYYY-MM-DD), `topic`, `caption`, `slides` (`title`, `text`). `handle` bo'sh qoladi.
+   - 5–8 slayd. 1-slayd: kuchli ilgak. Oxirgi slayd: "30 ta tayyor prompt bepul" va "Izohga PROMPT deb yozing".
+   - Sarlavha 70 belgidan, slayd matni 260 belgidan oshmasin.
+   - Caption: 1-qator ilgak, qisqa foyda, "izohga PROMPT deb yozing", 5–8 hashtag.
+   - Mavzular aralash: 4 tasi talabalar uchun (o'qish, imtihon, karyera, AI vositalari), 3 tasi kichik biznes uchun (marketing, sotuv, vaqt tejash).
+   - O'ylab topilgan statistika, foiz yoki "tadqiqot ko'rsatdiki" yozilmaydi.
+3. `node scripts/validate.js` — xato bo'lsa tuzat.
+4. Commit qilib `main` ga push qil. Slaydlarni chizish shart emas, robot o'zi chizadi.
+5. Qisqa xulosa yoz: o'tgan hafta nima yaxshi ketdi, keyingi hafta mavzulari.
 
 ## Qoidalar
-- Token va `.env` ni hech qachon chatga, logga yoki commit'ga chiqarma.
-- Boshqalarning postiga like/obuna/izoh avtomatik qilinmaydi.
-- Kunlik post soni: 1-hafta har 1–2 kunda 1 ta, 2-haftadan kuniga 1–2 ta. 24 soatda 50 tadan oshmaydi.
-- Rasmlar faqat JPEG, 1080×1350.
+- Token va `.env` ni hech qachon chatga, logga yoki commit'ga chiqarma. Token faqat GitHub secret'da.
+- Boshqalarning postiga like, obuna yoki izoh avtomatik qilinmaydi.
+- Kuniga 1 post. 24 soatda 50 tadan oshmaydi.
+- Rasmlar faqat JPEG, 1080×1350 (`render.js` o'zi shunday chizadi).
+- Postni o'chirish yoki to'xtatish: o'sha `post.json` ga `"approved": false` qo'shiladi.
