@@ -24,6 +24,7 @@ concurrency:
 env:
   IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
   IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
   IG_HANDLE: "@p2126907"
   PUBLIC_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/
   GRAPH_VERSION: v23.0
@@ -75,8 +76,8 @@ jobs:
       - name: Instagram'ga chiqarish
         if: steps.find.outputs.dir != '' && github.event.inputs.dry_run != 'true'
         run: |
-          if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$IG_USER_ID" ]; then
-            echo "::warning::IG_ACCESS_TOKEN yoki IG_USER_ID sozlanmagan, post chiqarilmadi."
+          if [ -z "$MAKE_WEBHOOK_URL" ] && { [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$IG_USER_ID" ]; }; then
+            echo "::warning::MAKE_WEBHOOK_URL ham, IG_ACCESS_TOKEN ham sozlanmagan, post chiqarilmadi."
             exit 0
           fi
           node scripts/publish.js "${{ steps.find.outputs.dir }}"

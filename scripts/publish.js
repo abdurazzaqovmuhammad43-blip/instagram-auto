@@ -25,6 +25,27 @@ for (const u of urls) {
 console.log(`${urls.length} ta rasm ochiq URL'da tayyor.`);
 if (dry) { console.log('--dry-run: chiqarilmadi.'); process.exit(0); }
 
+// Make.com yo'li: Meta developer akkauntisiz. Rasmlar va matn Make webhook'iga yuboriladi,
+// Make o'zining Instagram ulanishi orqali karuselni chiqaradi.
+if (process.env.MAKE_WEBHOOK_URL) {
+  const r = await fetch(process.env.MAKE_WEBHOOK_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      caption: post.caption || '',
+      topic: post.topic || '',
+      date: post.date || '',
+      media: urls.map((u) => ({ media_type: 'IMAGE', url: u })),
+    }),
+  });
+  const txt = await r.text();
+  if (!r.ok) throw new Error(`Make webhook xatosi ${r.status}: ${txt.slice(0, 200)}`);
+  const result = { via: 'make', sent_at: new Date().toISOString(), slides: urls.length, make_response: txt.slice(0, 200) };
+  fs.writeFileSync(path.join(dir, 'result.json'), JSON.stringify(result, null, 2));
+  console.log("Make'ga yuborildi:", txt.slice(0, 100));
+  process.exit(0);
+}
+
 const ig = need('IG_USER_ID');
 // 2) Har bir slayd uchun konteyner
 const children = [];
