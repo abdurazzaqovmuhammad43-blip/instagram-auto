@@ -1,14 +1,15 @@
 # Instagram karusel avtomatikasi — Claude uchun yo'riqnoma
 
 Akkaunt: @p2126907. Mavzu: AI, ta'lim, biznes. Auditoriya: talabalar, keyin kichik biznes egalari. Til: o'zbek (lotin).
-Pullik qism faqat Claude obunasi. Qolgan hammasi bepul GitHub robotlarida (`.github/workflows/`) ishlaydi.
+Pullik qism faqat Claude obunasi. Qolgan hammasi bepul: GitHub robotlari (`.github/workflows/`), Make.com (Instagram'ga chiqarish, Meta developer akkauntisiz) va ManyChat (DM).
+Instagram API token (`IG_ACCESS_TOKEN`) hozircha yo'q, shuning uchun `metrics.yml` va `prompt-dm.yml` o'tkazib yuboriladi; haftalik tahlilda natijalar bo'lmasa, shu bosqichni o'tkazib yubor.
 
 ## Kim nima qiladi
 
 | Ish | Kim | Qachon |
 |---|---|---|
-| Post chizish (JPEG) va Instagram'ga chiqarish | `publish.yml` | Har kuni 19:00 (Toshkent) |
-| "PROMPT" izohiga DM | `prompt-dm.yml` | Har 30 daqiqa |
+| Post chizish (JPEG) va Make.com webhook'iga yuborish (Make Instagram'ga chiqaradi) | `publish.yml` | Har kuni 19:00 (Toshkent) |
+| "PROMPT" izohiga DM | ManyChat (bepul, 25 kontaktgacha); token bo'lsa `prompt-dm.yml` | Darhol |
 | Natijalarni `data/metrics/` ga yozish | `metrics.yml` | Har kuni 20:30 |
 | Token yangilash | `refresh-token.yml` | Oyiga 2 marta |
 | Haftalik tahlil va keyingi 7 kunlik postlar | Claude | Har yakshanba |
