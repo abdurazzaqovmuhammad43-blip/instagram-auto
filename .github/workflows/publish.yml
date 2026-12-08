@@ -25,7 +25,7 @@ env:
   IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
   IG_USER_ID: ${{ secrets.IG_USER_ID }}
   MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
-  IG_HANDLE: "@p2126907"
+  IG_HANDLE: "@just_mukhammad"
   PUBLIC_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/
   GRAPH_VERSION: v23.0
 

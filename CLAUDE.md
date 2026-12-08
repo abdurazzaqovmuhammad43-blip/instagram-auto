@@ -1,6 +1,6 @@
 # Instagram karusel avtomatikasi — Claude uchun yo'riqnoma
 
-Akkaunt: @p2126907. Mavzu: AI, ta'lim, biznes. Auditoriya: talabalar, keyin kichik biznes egalari. Til: o'zbek (lotin).
+Akkaunt: @just_mukhammad (8-dekabrda @p2126907 dan ko'chirildi). Mavzu: AI, ta'lim, biznes. Auditoriya: talabalar, keyin kichik biznes egalari. Til: o'zbek (lotin).
 Pullik qism faqat Claude obunasi. Qolgan hammasi bepul: GitHub robotlari (`.github/workflows/`), Make.com (Instagram'ga chiqarish, Meta developer akkauntisiz) va ManyChat (DM).
 Instagram API token (`IG_ACCESS_TOKEN`) hozircha yo'q, shuning uchun `metrics.yml` va `prompt-dm.yml` o'tkazib yuboriladi; haftalik tahlilda natijalar bo'lmasa, shu bosqichni o'tkazib yubor.
 
