@@ -8,6 +8,24 @@ import path from 'node:path';
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tashkent' }).format(new Date());
 const dirs = fs.readdirSync('posts').map((d) => path.join('posts', d)).filter((d) => fs.existsSync(path.join(d, 'post.json')));
 
+// Bugun allaqachon post chiqqan bo'lsa, ikkinchisini chiqarmaymiz (kuniga 1 post).
+const tashDate = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tashkent' }).format(new Date(iso));
+for (const d of dirs) {
+  const r = path.join(d, 'result.json');
+  if (!fs.existsSync(r)) continue;
+  try {
+    const res = JSON.parse(fs.readFileSync(r, 'utf8'));
+    const at = res.sent_at || res.published_at;
+    if (at && tashDate(at) === today) process.exit(0);
+  } catch {}
+}
+
+// Faqat 18:30–23:59 (Toshkent) oralig'ida chiqaramiz. GitHub jadvali ba'zan soatlab kechikadi.
+if (!process.env.FORCE_ANY_TIME) {
+  const hm = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Tashkent', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+  if (hm < '18:30') process.exit(0);
+}
+
 const ready = [];
 for (const d of dirs) {
   let post;

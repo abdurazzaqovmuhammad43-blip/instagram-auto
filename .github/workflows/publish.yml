@@ -3,7 +3,9 @@ name: Post chiqarish
 
 on:
   schedule:
-    - cron: "0 14 * * *" # 14:00 UTC = 19:00 Toshkent
+    # GitHub jadvali kechikishi mumkin, shuning uchun 19:00–22:30 (Toshkent) oralig'ida bir necha marta uriniladi.
+    # Kuniga faqat 1 post chiqadi: next-post.js bugun chiqqan post bo'lsa, hech narsa qaytarmaydi.
+    - cron: "7,37 14-17 * * *"
   workflow_dispatch:
     inputs:
       post:
@@ -42,6 +44,7 @@ jobs:
           FORCED_POST: ${{ github.event.inputs.post }}
         run: |
           if [ -n "$FORCED_POST" ]; then DIR="$FORCED_POST"; else DIR="$(node scripts/next-post.js)"; fi
+          echo "Tanlangan papka: ${DIR:-yo'q}"
           case "$DIR" in ""|posts/[A-Za-z0-9._-]*) ;; *) echo "Noto'g'ri papka: $DIR"; exit 1;; esac
           if [ -z "$DIR" ]; then echo "Bugun chiqadigan post yo'q."; fi
           echo "dir=$DIR" >> "$GITHUB_OUTPUT"
