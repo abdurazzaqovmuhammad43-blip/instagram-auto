@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-17",
+  "topic": "Javob bermagan mijozga qayta yozish (follow-up)",
+  "handle": "",
+  "accent": "#7C4DFF",
+  "caption": "Mijoz narxni so'radi-yu, jim bo'lib qoldimi? 👇\n\nBezovta qilmasdan qayta yozish uchun 4 ta tayyor shablon.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#sotuv #biznes #tadbirkor #mijoz #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Narxni so'rab, jim bo'lgan mijozga nima deb yozish kerak?",
+      "text": "Qayta yozish majburlash emas, yordam berish."
+    },
+    {
+      "title": "1. Yumshoq eslatma",
+      "text": "\"Assalomu alaykum! Kecha so'ragan [mahsulot] bo'yicha savollaringiz qoldimi? Bajonidil javob beraman.\""
+    },
+    {
+      "title": "2. Foydali qo'shimcha",
+      "text": "\"[Mahsulot]ni tanlashda ko'pchilik [X] haqida so'raydi. Qisqa tushuntirib yuboraymi?\""
+    },
+    {
+      "title": "3. Tanlov bering",
+      "text": "\"Sizga qaysi biri qulay: [A variant] yoki [B variant]?\""
+    },
+    {
+      "title": "AI bilan o'z shabloningiz",
+      "text": "\"Biznesim: [tavsif]. Javob bermagan mijozga 3 ta qisqa, iliq follow-up xabar yoz.\""
+    },
+    {
+      "title": "Chegara",
+      "text": "1–2 marta yozing, keyin to'xtang. Ko'p xabar mijozni uzoqlashtiradi."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}

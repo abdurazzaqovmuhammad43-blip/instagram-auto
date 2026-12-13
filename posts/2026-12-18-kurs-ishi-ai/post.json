@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-18",
+  "topic": "Kurs ishi va referatda AI'dan halol foydalanish",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "Kurs ishini AI bilan yozish mumkinmi? Ha, lekin to'g'ri yo'li bor 👇\n\nReja, manba va tahrirda yordam oling, matnni o'zingiz yozing.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #kursishi #referat #oqish #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Kurs ishida AI'dan foydalanishning to'g'ri yo'li",
+      "text": "Ko'chirib olmang, fikrlashni tezlashtiring."
+    },
+    {
+      "title": "1. Mavzuni toraytiring",
+      "text": "\"Mavzum: [mavzu]. Uni kurs ishi uchun aniqroq qilishning 5 ta variantini taklif qil.\""
+    },
+    {
+      "title": "2. Reja tuzing",
+      "text": "\"Shu mavzu uchun kirish, 3 ta bob va xulosadan iborat reja tuz.\""
+    },
+    {
+      "title": "3. Manba qidirish",
+      "text": "AI'dan kalit so'zlar so'rang va manbalarni Google Scholar yoki kutubxonadan o'zingiz toping. AI keltirgan manbalar ba'zan mavjud bo'lmaydi."
+    },
+    {
+      "title": "4. Tahrir",
+      "text": "\"Mana mening bobim: [matn]. Mantiqiy uzilishlarni va noaniq gaplarni ko'rsat.\""
+    },
+    {
+      "title": "Qoida",
+      "text": "O'qituvchingizning AI bo'yicha talablarini oldindan so'rang."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}
