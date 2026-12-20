@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-25",
+  "topic": "O'qiganni esda saqlash uchun AI bilan mashq",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "O'qiysiz, ertasiga esa esingizda qolmaydimi? 👇\n\nQayta o'qish o'rniga o'zingizni savol bilan sinang. Promptlar ichida.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #oqish #xotira #imtihon #ai #chatgpt #uzbekistan",
+  "slides": [
+    {
+      "title": "O'qiganingiz ertasiga esdan chiqyaptimi?",
+      "text": "Qayta-qayta o'qish o'rniga shu 4 usulni sinang."
+    },
+    {
+      "title": "1. Savol-javob kartochkalari",
+      "text": "\"Mana konspektim: [matn]. Undan 15 ta kartochka tuz: oldida savol, orqasida qisqa javob.\""
+    },
+    {
+      "title": "2. O'z so'zingiz bilan ayting",
+      "text": "\"Men [mavzu]ni tushuntiraman: [matn]. Xato yoki tushib qolgan joylarni ko'rsat.\""
+    },
+    {
+      "title": "3. Takrorlash jadvali",
+      "text": "\"Bugun [mavzu]ni o'rgandim. 1, 3, 7 va 14 kundan keyin takrorlash uchun qisqa reja tuz.\""
+    },
+    {
+      "title": "4. Hayotga bog'lang",
+      "text": "\"[Tushuncha]ni kundalik hayotdan 3 ta misol bilan tushuntir.\""
+    },
+    {
+      "title": "Bugun sinab ko'ring",
+      "text": "Bitta mavzu oling, kitobni yoping va eslaganingizni yozing. Keyin AI bilan tekshiring."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-27",
+  "topic": "Yangi yil maqsadlarini AI bilan rejaga aylantirish",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "2027-yil maqsadlaringiz yana ro'yxatda qolib ketmasin 👇\n\nKatta maqsadni haftalik kichik qadamlarga bo'ling.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #maqsad #2027 #karyera #rivojlanish #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "2027-yil maqsadingiz yana qog'ozda qolmasin",
+      "text": "Orzuni rejaga aylantiradigan 5 ta prompt."
+    },
+    {
+      "title": "1. Yilni yakunlang",
+      "text": "\"Menga 2026-yil haqida 7 ta savol ber: nima ishladi, nima ishlamadi. Keyin xulosa chiqar.\""
+    },
+    {
+      "title": "2. Maqsadni aniqlang",
+      "text": "\"Maqsadim: [maqsad]. Uni o'lchanadigan va muddati aniq qilib qayta yoz.\""
+    },
+    {
+      "title": "3. Qadamlarga bo'ling",
+      "text": "\"Shu maqsadni 3 oylik bosqichlarga, birinchi oyni esa haftalik vazifalarga bo'l.\""
+    },
+    {
+      "title": "4. To'siqlarni oldindan ko'ring",
+      "text": "\"Meni nima to'xtatib qo'yishi mumkin? Har bir to'siq uchun oddiy zaxira reja yoz.\""
+    },
+    {
+      "title": "5. Haftalik hisobot",
+      "text": "\"Har yakshanba menga 3 ta savol ber: nima qildim, nima xalaqit berdi, keyingi qadam nima?\""
+    },
+    {
+      "title": "Kamroq oling",
+      "text": "10 ta maqsad o'rniga 1–2 tasini tanlang va birinchi qadamni bugun qo'ying."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}

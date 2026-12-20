@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-23",
+  "topic": "Taqdimotni AI bilan tayyorlash va himoya qilish",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "Ertaga taqdimot, slaydlar esa hali bo'shmi? 👇\n\nReja, slayd matni va himoya savollariga tayyorgarlik uchun promptlar.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #taqdimot #prezentatsiya #oqish #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Taqdimotingiz zerikarli chiqyaptimi? Shu tartibda qiling",
+      "text": "Avval fikr, keyin slayd. 5 qadamda tayyorlaning."
+    },
+    {
+      "title": "1. Bitta asosiy fikr",
+      "text": "\"Mavzum: [mavzu]. Tinglovchi eslab qolishi kerak bo'lgan bitta asosiy fikrni 3 xil variantda yoz.\""
+    },
+    {
+      "title": "2. Slaydlar rejasi",
+      "text": "\"Shu fikr uchun 8 slaydli reja tuz. Har bir slaydda: sarlavha va ko'pi bilan 3 ta qisqa punkt.\""
+    },
+    {
+      "title": "3. Nutq matni",
+      "text": "\"Har bir slayd uchun 30 soniyalik og'zaki matn yoz. Og'zaki tilda, kitobiy emas.\""
+    },
+    {
+      "title": "4. Savollarga tayyorlaning",
+      "text": "\"Sen talabchan o'qituvchisan. Taqdimotim bo'yicha 7 ta qiyin savol ber.\""
+    },
+    {
+      "title": "5. Ovoz chiqarib mashq",
+      "text": "Kamida 2 marta vaqtni o'lchab gapiring. Slayddan o'qimang, tinglovchiga qarang."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}

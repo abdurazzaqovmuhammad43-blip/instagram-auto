@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-24",
+  "topic": "Salbiy izohga AI yordamida to'g'ri javob yozish",
+  "handle": "",
+  "accent": "#7C4DFF",
+  "caption": "Mijoz yomon izoh qoldirdi. O'chirasizmi yoki javob berasizmi? 👇\n\nVaziyatni yumshatadigan javob tuzilishi va tayyor promptlar.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#biznes #mijoz #xizmat #tadbirkor #smm #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Yomon izohni o'chirmang. Avval shuni o'qing",
+      "text": "Javobingizni bitta mijoz emas, hamma o'qiydi."
+    },
+    {
+      "title": "1. Darhol yozmang",
+      "text": "Jahl ustida yozilgan javob vaziyatni og'irlashtiradi. Avval buyurtma tafsilotini tekshiring."
+    },
+    {
+      "title": "2. Muammoni ajrating",
+      "text": "\"Mana izoh: [matn]. Mijoz aslida nimadan norozi? Hissiyot va faktlarni alohida yoz.\""
+    },
+    {
+      "title": "3. Javob tuzilishi",
+      "text": "Tushunish, uzr (xato bizda bo'lsa), aniq yechim va shaxsiy xabarga taklif. 3–4 gap yetadi."
+    },
+    {
+      "title": "4. Javobni yozdiring",
+      "text": "\"Shu izohga xotirjam va hurmatli javob yoz. Bahslashma. Yechim: [yechim]. 4 gapdan oshmasin.\""
+    },
+    {
+      "title": "5. Xulosa chiqaring",
+      "text": "\"Mana oxirgi shikoyatlar: [ro'yxat]. Takrorlanayotgan muammo va uni tuzatish yo'lini ayt.\""
+    },
+    {
+      "title": "Ehtiyot bo'ling",
+      "text": "AI'ga mijozning telefon raqami, manzili yoki to'lov ma'lumotini bermang."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}
