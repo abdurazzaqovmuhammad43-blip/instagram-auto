@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-30",
+  "topic": "Qiyin mavzuni AI bilan tushunib olish",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "Darsda tushunmagan mavzungiz bormi? 👇\n\nAI javobni ko'chirib berish uchun emas, tushuntirib berish uchun ishlatilsa foydali.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #oqish #imtihon #universitet #bilim #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Tushunmagan mavzuni AI bilan oching",
+      "text": "Javobni ko'chirmasdan, mavzuni tushunish uchun 5 ta prompt."
+    },
+    {
+      "title": "1. Oddiydan boshlang",
+      "text": "\"[Mavzu]ni hech narsa bilmaydigan odamga tushuntir. Murakkab atamalarsiz, hayotiy misol bilan.\""
+    },
+    {
+      "title": "2. Qadamma-qadam",
+      "text": "\"Shu masalani yechma. Faqat birinchi qadamni ko'rsat va keyingisini o'zim topishim uchun savol ber.\""
+    },
+    {
+      "title": "3. Xatoni toping",
+      "text": "\"Mana mening yechimim: [yechim]. Qayerda xato qildim? To'g'ri javobni aytmasdan yo'naltir.\""
+    },
+    {
+      "title": "4. O'xshash misollar",
+      "text": "\"Shu turdagi 3 ta masala ber: oson, o'rtacha, qiyin. Javoblarini men so'ragandagina ko'rsat.\""
+    },
+    {
+      "title": "5. O'zingiz tushuntiring",
+      "text": "\"Men senga [mavzu]ni tushuntiraman. Qayerda chalkashsam yoki bo'shliq qoldirsam, ko'rsat.\""
+    },
+    {
+      "title": "Esda tuting",
+      "text": "AI ham xato qiladi. Muhim formulalar va ta'riflarni darslik yoki o'qituvchi bilan tekshiring."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}

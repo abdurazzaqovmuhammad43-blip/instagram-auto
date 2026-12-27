@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-02",
+  "topic": "Mijoz savollariga tez javob shablonlarini AI bilan tayyorlash",
+  "handle": "",
+  "accent": "#7C4DFF",
+  "caption": "Har kuni bir xil savollarga qayta-qayta javob yozasizmi? 👇\n\nBir marta shablon tayyorlang va javob vaqtini qisqartiring.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#biznes #mijoz #sotuv #vaqt #tadbirkor #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Bir xil savolga har kuni javob yozmang",
+      "text": "Tez javob shablonlarini tayyorlash uchun 5 ta prompt."
+    },
+    {
+      "title": "1. Savollarni yig'ing",
+      "text": "DM va Telegram'dagi oxirgi xabarlarni ko'rib chiqing. Eng ko'p takrorlangan 10 ta savolni yozing."
+    },
+    {
+      "title": "2. Javob shablonlari",
+      "text": "\"Biznesim: [tavsif]. Mana mijozlar savollari: [ro'yxat]. Har biriga 2–3 gapli, samimiy javob yoz.\""
+    },
+    {
+      "title": "3. Narx savoliga javob",
+      "text": "\"Mijoz faqat 'narxi qancha?' deb yozdi. Narxni aytib, qiymatini ham tushuntiradigan qisqa javob yoz.\""
+    },
+    {
+      "title": "4. Keyingi qadam",
+      "text": "\"Har bir javob oxiriga mijozni keyingi qadamga undovchi bitta savol qo'sh. Bosim qilmasin.\""
+    },
+    {
+      "title": "5. Ohangni moslang",
+      "text": "\"Shu javoblarni 'siz'lab, hurmat bilan, lekin rasmiyatchiliksiz qayta yoz. Emoji kam bo'lsin.\""
+    },
+    {
+      "title": "Saqlab qo'ying",
+      "text": "Shablonlarni Instagram va Telegram'dagi tez javoblar bo'limiga saqlang. Har birini mijozga moslab yuboring."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-03",
+  "topic": "Grant va stipendiya uchun motivatsion xatni AI bilan yozish",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "Grant yoki stipendiyaga topshirmoqchimisiz? 👇\n\nMotivatsion xat sizning hikoyangiz. AI uni tartibga solishga yordam beradi.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #grant #stipendiya #motivatsionxat #xorijdaoqish #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Motivatsion xatingiz shablonga o'xshamasin",
+      "text": "Grant va stipendiya xatini yozish uchun 5 ta prompt."
+    },
+    {
+      "title": "1. Hikoyangizni toping",
+      "text": "\"Men [yo'nalish]ga topshiryapman. Menga 10 ta savol ber: nega shu soha, qanday tajribam va maqsadim bor.\""
+    },
+    {
+      "title": "2. Reja tuzing",
+      "text": "\"Javoblarim asosida xat rejasini tuz: kirish, tajriba, nega aynan shu dastur, kelajak maqsadi.\""
+    },
+    {
+      "title": "3. Talablarga moslang",
+      "text": "\"Mana dastur talablari: [matn]. Xatimda qaysi talab yoritilmagan? Nimani qo'shishim kerak?\""
+    },
+    {
+      "title": "4. Qisqartiring",
+      "text": "\"Xatim [N] so'z, limit [M] so'z. Mazmunini va mening ohangimni saqlab qisqartir.\""
+    },
+    {
+      "title": "5. Tanqidiy o'qing",
+      "text": "\"Qabul komissiyasi a'zosi sifatida xatimni o'qi. 3 ta kuchli va 3 ta zaif joyini ayt.\""
+    },
+    {
+      "title": "Halol bo'ling",
+      "text": "Faqat o'z tajribangizni yozing. Komissiya AI yozgan umumiy gaplarni tez sezadi."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}

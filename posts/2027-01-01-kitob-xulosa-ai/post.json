@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-01",
+  "topic": "Yangi yilda kitob o'qish odatini AI bilan shakllantirish",
+  "handle": "",
+  "accent": "#2B59FF",
+  "caption": "Bu yil ko'proq kitob o'qishni rejalashtirdingizmi? 👇\n\nAI kitob o'rnini bosmaydi, lekin o'qiganingizni eslab qolishga yordam beradi.\n\nTayyor 30 ta promptni olish uchun izohga PROMPT deb yozing.\n\n#talaba #kitob #oqish #odat #yangiyil #ai #uzbekistan",
+  "slides": [
+    {
+      "title": "Bu yil o'qigan kitobingiz esdan chiqmasin",
+      "text": "Kitob o'qish odatini mustahkamlash uchun 5 ta prompt."
+    },
+    {
+      "title": "1. Kitob tanlang",
+      "text": "\"Men [yo'nalish] talabasiman, qiziqishlarim: [ro'yxat]. Yanvar uchun o'qishga oson 5 ta kitob taklif qil.\""
+    },
+    {
+      "title": "2. O'qish rejasi",
+      "text": "\"[Kitob] [N] betdan iborat. Uni 4 haftada tugatish uchun kunlik reja tuz. Kuniga 20 daqiqa.\""
+    },
+    {
+      "title": "3. Bobdan keyin",
+      "text": "\"Bu bobda tushunganlarim: [qisqa yozuv]. Muhim fikrni o'tkazib yubormadimmi? 3 ta savol ber.\""
+    },
+    {
+      "title": "4. Hayotga bog'lang",
+      "text": "\"Shu kitobdagi [g'oya]ni o'qish va kundalik hayotimda qanday qo'llasam bo'ladi? 3 ta misol ber.\""
+    },
+    {
+      "title": "5. Qisqa xulosa",
+      "text": "\"Yozuvlarim asosida kitob bo'yicha 1 betlik xulosa tuz: asosiy g'oya, 5 ta fikr, men uchun 1 ta harakat.\""
+    },
+    {
+      "title": "Avval o'zingiz o'qing",
+      "text": "Xulosani kitob o'rniga emas, o'qigandan keyin yozing. Shunda u sizniki bo'ladi."
+    },
+    {
+      "title": "30 ta tayyor prompt bepul",
+      "text": "Izohga PROMPT deb yozing,\nhavolani DM'da yuboraman."
+    }
+  ]
+}
